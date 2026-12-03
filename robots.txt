@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashlandwaterdamagepros.com/sitemap.xml
